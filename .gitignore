@@ -1,0 +1,17 @@
+﻿# Only web-ready files belong in this repo
+.env
+.env.*
+*.key
+*.pem
+originals/
+drafts/
+notes/
+*.psd
+*.raw
+*.cr2
+*.nef
+*.arw
+*.dng
+Thumbs.db
+.DS_Store
+
